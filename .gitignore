@@ -1,0 +1,33 @@
+# Miscellaneous
+.vscode/
+.DS_Store
+.env
+*.log
+
+# Web
+web/node_modules/
+web/dist/
+
+# Flutter/Mobile
+mobile/.dart_tool/
+mobile/.packages
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/ios/.generated/
+mobile/ios/Flutter/Ephemeral.xcconfig
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/ios/ServiceDefinitions.json
+mobile/ios/Runner/GeneratedPluginRegistrant.h
+mobile/ios/Runner/GeneratedPluginRegistrant.m
+mobile/android/local.properties
+mobile/android/key.properties
+mobile/android/.gradle/
+mobile/android/app/src/main/res/values/strings.xml
+
+# Executables
+*.exe
+*.dll
+*.so
+*.dylib
